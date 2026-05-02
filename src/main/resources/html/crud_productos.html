@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CRUD Productos</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/crud_productos.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1>
+        <i class="fa-solid fa-shirt"></i>
+        Gestión de Productos
+    </h1>
+
+    <nav>
+        <a href="main.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="gestion.html"><i class="fa-solid fa-gear"></i> Administración</a>
+        <a href="crud_categorias.html"><i class="fa-solid fa-layer-group"></i> Categorías</a>
+        <a href="crud_usuarios.html"><i class="fa-solid fa-users"></i> Usuarios</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="titulo">
+        <h2>Administración de Productos</h2>
+        <p>Gestione los productos de la tienda.</p>
+    </section>
+
+    <section class="acciones">
+        <a href="agregar_producto.html" class="btn-agregar">
+            <i class="fa-solid fa-plus"></i>
+            Nuevo Producto
+        </a>
+    </section>
+
+    <section class="tabla-contenedor">
+
+        <table>
+
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Precio</th>
+                <th>Categoría</th>
+                <th>Acciones</th>
+            </tr>
+            </thead>
+
+            <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Polo básico</td>
+                <td>S/ 25</td>
+                <td>Polos</td>
+
+                <td class="acciones-tabla">
+
+                    <a href="editar_producto.html" class="btn-editar">
+                        <i class="fa-solid fa-pen"></i>
+                    </a>
+
+                    <button class="btn-eliminar">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Jeans clásico</td>
+                <td>S/ 80</td>
+                <td>Pantalones</td>
+
+                <td class="acciones-tabla">
+
+                    <a href="editar_producto.html" class="btn-editar">
+                        <i class="fa-solid fa-pen"></i>
+                    </a>
+
+                    <button class="btn-eliminar">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+
+                </td>
+            </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Urban Style - Proyecto Académico</p>
+</footer>
+
+</body>
+</html>

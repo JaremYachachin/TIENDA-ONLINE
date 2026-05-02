@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo</title>
+
+    <!-- FUENTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/catalogo.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <h1>
+        <i class="fa-solid fa-store"></i> Urban Style
+    </h1>
+
+    <nav>
+        <a href="main.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="catalogo.html"><i class="fa-solid fa-shirt"></i> Catálogo</a>
+        <a href="carrito.html"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+        <a href="gestion.html"><i class="fa-solid fa-user-gear"></i> Administración</a>
+    </nav>
+
+</header>
+
+<!-- MAIN -->
+<main>
+
+    <section class="titulo">
+        <h2>Catálogo</h2>
+    </section>
+
+    <section class="contenedor">
+
+        <!-- 🔽 DESPLEGABLE -->
+        <div class="dropdown">
+
+            <input type="radio" name="filtro" id="todos" checked>
+            <input type="radio" name="filtro" id="polos">
+            <input type="radio" name="filtro" id="jeans">
+            <input type="radio" name="filtro" id="zapatillas">
+
+            <details>
+                <summary>Filtrar productos ▼</summary>
+
+                <label for="todos">Todos</label>
+                <label for="polos">Polos</label>
+                <label for="jeans">Jeans</label>
+                <label for="zapatillas">Zapatillas</label>
+            </details>
+
+        </div>
+
+        <!-- PRODUCTOS -->
+        <div class="productos">
+
+            <article class="producto polos">
+                <h3>Polo Oversize</h3>
+                <p>S/ 35</p>
+                <a href="carrito.html" class="btn">Agregar al carrito</a>
+            </article>
+
+            <article class="producto polos">
+                <h3>Polo Básico</h3>
+                <p>S/ 25</p>
+                <a href="carrito.html" class="btn">Agregar al carrito</a>
+            </article>
+
+            <article class="producto jeans">
+                <h3>Jeans Slim</h3>
+                <p>S/ 80</p>
+                <a href="carrito.html" class="btn">Agregar al carrito</a>
+            </article>
+
+            <article class="producto zapatillas">
+                <h3>Zapatillas Urbanas</h3>
+                <p>S/ 120</p>
+                <a href="carrito.html" class="btn">Agregar al carrito</a>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Urban Style - Proyecto Académico</p>
+</footer>
+
+</body>
+</html>

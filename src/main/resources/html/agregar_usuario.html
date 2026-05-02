@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Agregar Usuario</title>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+          rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="/css/agregar_usuario.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <h1>
+        <i class="fa-solid fa-user-plus"></i>
+
+        Registrar Usuario
+    </h1>
+
+    <!-- NAV -->
+    <nav>
+
+        <a href="main.html">
+            <i class="fa-solid fa-house"></i>
+            Inicio
+        </a>
+
+        <a href="crud_usuarios.html">
+            <i class="fa-solid fa-users"></i>
+            Usuarios
+        </a>
+
+        <a href="gestion.html">
+            <i class="fa-solid fa-gear"></i>
+            Administración
+        </a>
+
+    </nav>
+
+</header>
+
+<!-- MAIN -->
+<main>
+
+    <!-- FORMULARIO -->
+    <section class="formulario-container">
+
+        <h2>
+            Nuevo Usuario
+        </h2>
+
+        <p>
+            Complete la información para registrar un usuario.
+        </p>
+
+        <form action="crud_usuarios.html"
+              method="get">
+
+            <!-- NOMBRE -->
+            <label for="nombre">
+                Nombre
+            </label>
+
+            <input type="text"
+                   id="nombre"
+                   placeholder="Ingrese el nombre">
+
+            <!-- CORREO -->
+            <label for="correo">
+                Correo Electrónico
+            </label>
+
+            <input type="email"
+                   id="correo"
+                   placeholder="Ingrese el correo">
+
+            <!-- CONTRASEÑA -->
+            <label for="password">
+                Contraseña
+            </label>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Ingrese la contraseña">
+
+            <!-- ROL -->
+            <label for="rol">
+                Rol
+            </label>
+
+            <select id="rol">
+
+                <option>
+                    Seleccione un rol
+                </option>
+
+                <option>
+                    Administrador
+                </option>
+
+                <option>
+                    Cliente
+                </option>
+
+            </select>
+
+            <!-- BOTONES -->
+            <section class="botones">
+
+                <button type="submit"
+                        class="btn-guardar">
+
+                    <i class="fa-solid fa-floppy-disk"></i>
+
+                    Guardar
+
+                </button>
+
+                <a href="crud_usuarios.html"
+                   class="btn-cancelar">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Volver
+
+                </a>
+
+            </section>
+
+        </form>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © 2026 Urban Style - Proyecto Académico
+    </p>
+
+</footer>
+
+</body>
+
+</html>
